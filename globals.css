@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #F9F9F7;
+  --bg-cream-deep: #F1F1EC;
+  --navy: #0A192F;
+  --navy-soft: #12243D;
+  --emerald: #10B981;
+  --emerald-deep: #0E9E6F;
+  --hairline: rgba(10, 25, 47, 0.08);
+  --hairline-strong: rgba(10, 25, 47, 0.18);
+}
+
+html,
+body,
+#__next {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--navy);
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  font-feature-settings: 'ss01', 'cv11';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings use Playfair Display for editorial, institutional contrast */
+h1,
+h2,
+h3,
+.font-display {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+/* Sharp 90-degree edges everywhere — the "Pillar" aesthetic */
+* {
+  border-radius: 0 !important;
+}
+
+/* Institutional container widths — optimized for ultra-wide 1440px+ monitors */
+.container-institutional {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-institutional {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-institutional {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+}
+
+/* Editorial eyebrow label */
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--navy);
+  opacity: 0.6;
+}
+
+/* Fade-in-up on scroll — subtle, nothing flashy */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.9s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.fade-in-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-up.delay-1 {
+  transition-delay: 0.1s;
+}
+.fade-in-up.delay-2 {
+  transition-delay: 0.22s;
+}
+.fade-in-up.delay-3 {
+  transition-delay: 0.34s;
+}
+
+/* Hairline dividers for institutional layouts */
+.hairline {
+  background-color: var(--hairline);
+}
+.hairline-strong {
+  background-color: var(--hairline-strong);
+}
+
+/* CTA — Emerald button used sparingly */
+.btn-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--emerald);
+  color: #ffffff;
+  padding: 1.05rem 2rem;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-emerald:hover {
+  background-color: var(--emerald-deep);
+  transform: translateY(-1px);
+}
+
+.btn-emerald svg {
+  margin-left: 0.75rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-emerald:hover svg {
+  transform: translateX(4px);
+}
+
+/* Ghost CTA — outline navy */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: var(--navy);
+  padding: 1.05rem 2rem;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid var(--navy);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-ghost:hover {
+  background-color: var(--navy);
+  color: var(--bg-cream);
+}
+
+/* Calculator: custom slider — navy track, emerald thumb */
+.pp-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: var(--hairline-strong);
+  outline: none;
+  cursor: pointer;
+}
+
+.pp-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: var(--emerald);
+  border: 2px solid var(--navy);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.pp-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.pp-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: var(--emerald);
+  border: 2px solid var(--navy);
+  cursor: pointer;
+}
+
+/* Calculator: text inputs — navy ink on cream */
+.pp-input {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--hairline-strong);
+  padding: 0.9rem 0;
+  color: var(--navy);
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  transition: border-color 0.25s ease;
+}
+
+.pp-input::placeholder {
+  color: rgba(10, 25, 47, 0.4);
+}
+
+.pp-input:focus {
+  outline: none;
+  border-bottom-color: var(--emerald);
+}
+
+/* Calculator: choice tiles */
+.pp-choice {
+  width: 100%;
+  text-align: left;
+  background-color: transparent;
+  border: 1px solid var(--hairline-strong);
+  padding: 1.15rem 1.25rem;
+  color: var(--navy);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.pp-choice:hover {
+  border-color: var(--navy);
+}
+
+.pp-choice[data-selected='true'] {
+  border-color: var(--emerald);
+  background-color: rgba(16, 185, 129, 0.05);
+  color: var(--navy);
+}
+
+/* Modal — calendly */
+.pp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 25, 47, 0.75);
+  backdrop-filter: blur(6px);
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  animation: fadeBackdrop 0.4s ease;
+}
+
+.pp-modal {
+  background-color: var(--bg-cream);
+  width: 100%;
+  max-width: 960px;
+  height: 82vh;
+  max-height: 780px;
+  border: 1px solid var(--hairline-strong);
+  position: relative;
+  animation: modalRise 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@keyframes fadeBackdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Selection color */
+::selection {
+  background: var(--navy);
+  color: var(--bg-cream);
+}

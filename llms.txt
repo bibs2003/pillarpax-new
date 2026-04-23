@@ -1,0 +1,36 @@
+# Pillar & Pax Advisory Group
+
+> Elite AI automation and lead generation agency specializing in autonomous systems for high-ticket service businesses. We build custom AI infrastructure that replaces manual bottlenecks with 24/7 autonomous workflows.
+
+## Overview
+
+Pillar & Pax Advisory Group architects resilient, scalable business infrastructure for service operators who need to scale without adding headcount. We focus on high-efficiency, low-cost technical solutions using self-hosted n8n and frontier LLMs to drive measurable business growth. Based in New York (Flatiron) and Philadelphia (Rittenhouse).
+
+## Core Services
+
+- [Lead Generation Systems](https://pillarpax.com/#services): End-to-end automated discovery, research, and outreach for high-ticket leads.
+- [Workflow Optimization](https://pillarpax.com/#services): Custom n8n pipelines that automate internal business operations.
+- [Business Intelligence Dashboards](https://pillarpax.com/#services): Centralized command centers for real-time tracking of Stripe, ads, and lead lifecycles.
+- [ROI Calculator](https://pillarpax.com/calculator): Interactive tool to model the return on automation for your operation.
+
+## Why Pillar & Pax
+
+- **Technical Excellence:** Self-hosted tools and custom code that bypass standard subscription limits and preserve data privacy.
+- **Spec-Work Model:** We deliver unique, permissionless value by building functional mockups before the pitch.
+- **Systems Architecture:** We don't install bots — we build resilient, scalable business infrastructure.
+- **Diagnostic-First:** Consultations identify the highest-leverage point of friction before any recommendation is made.
+
+## Engagement
+
+- [Request a Private Consultation](https://calendly.com/pillar-pax/30min): 30-minute diagnostic call. We arrive prepared — not to pitch, but to diagnose. A written assessment follows within 24 hours.
+
+## Key Resources
+
+- [Philosophy](https://pillarpax.com/#philosophy): Our operating principles and approach to AI infrastructure.
+- [Services](https://pillarpax.com/#services): Detailed breakdown of our service offerings.
+- [Calculator](https://pillarpax.com/calculator): Model your ROI from automation.
+
+## Contact
+
+- Book a call: https://calendly.com/pillar-pax/30min
+- Offices: New York (Flatiron) · Philadelphia (Rittenhouse)
